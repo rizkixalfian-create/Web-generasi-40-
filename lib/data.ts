@@ -1,0 +1,14 @@
+import manifest from './manifest.json';
+export const IG = 'https://www.instagram.com/40generationsblack_zoo?gwpx=MzN0Z3BzcmwzeW9z';
+export const PORTFOLIO = 'https://lucienexe-portofolio.vercel.app';
+export const IG_DEV = 'https://www.instagram.com/lucienskiy/';
+export const MEMBERS = ['Ahmad Fauzan Alfiansyah','Akmal Sajad Asybiyahi','Anbi Burhanudin','Azki Ahmad Faisal','Andika Nasrullah','Cahya Gumelar','Fahmi Maulidan','Hafidz Bayanudin','Maarij Karrem','Mugni Muhammad Akbar','Riza Fatra Fadila','Rizki Muhamad Arifin','Satria Nurdin','Zaid Zayyan Firzatullah'];
+export const NAV = [['informasi','Informasi'],['foto','Foto'],['video','Video'],['tentang','Tentang Generasi 40'],['pesan','Pesan untuk Generasi 40']] as const;
+export const ABOUT = ['Enam tahun bukanlah waktu yang sebentar untuk sebuah perjalanan yang bernama kebersamaan.','Di Generasi 40 PPI 73 Garogol ini, kita telah melewati begitu banyak cerita, tawa, canda, perjuangan, perbedaan, bahkan mungkin pertengkaran yang tanpa kita sadari justru menjadi bagian dari kenangan yang akan selalu kita ingat.','Mungkin sebagian dari kita sudah bersama sejak enam tahun lalu. Ada juga yang baru bergabung sekitar tiga tahun terakhir. Namun, lamanya waktu bukanlah satu-satunya ukuran sebuah kebersamaan.','Kita datang dari latar belakang yang berbeda, membawa sifat, pemikiran, dan karakter masing-masing. Perbedaan itulah yang membuat Generasi 40 memiliki warna tersendiri.','Waktu akan terus berjalan. Kita akan semakin dewasa, memiliki kesibukan masing-masing, mengejar cita-cita, dan mungkin suatu saat tidak lagi bisa berkumpul seperti sekarang.','Namun, satu hal yang semoga tidak pernah berubah adalah rasa persaudaraan yang telah kita bangun selama ini.','Kita mungkin tidak selamanya berada di tempat yang sama, tetapi kita akan selalu memiliki satu hal yang sama: kita pernah menjadi bagian dari Generasi 40.','Enam tahun hanyalah angka, tetapi kenangan yang tercipta di dalamnya tidak akan pernah bisa dihitung.'];
+export type Photo = { title: string; original: string; path: string; src: string; w: number; h: number };
+export type Video = { title: string; original: string; path: string; src: string; poster: string; duration: number; format: string };
+export const PHOTOS = manifest.photos as Photo[];
+export const VIDEOS = manifest.videos as Video[];
+export const PORTRAITS = manifest.members as Record<string, string>;
+export const LOGO = manifest.logo as string;
+export const HERO = (PHOTOS.find(p => p.original.startsWith('Foto Bersama.')) ?? PHOTOS[0])?.src;
